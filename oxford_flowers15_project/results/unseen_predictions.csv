@@ -1,0 +1,31 @@
+﻿filename,orig_file,true_class,true_class_ua,pred_class,confidence_pct,correct
+unseen_01_image_07187.jpg,image_07187.jpg,tiger_lily,Тигрова лілія,tiger_lily,99.82,True
+unseen_02_image_05517.jpg,image_05517.jpg,magnolia,Магнолія,magnolia,97.72,True
+unseen_03_image_01513.jpg,image_01513.jpg,poinsettia,Пуансетія,poinsettia,99.97,True
+unseen_04_image_07216.jpg,image_07216.jpg,moon_orchid,Орхідея фаленопсис,moon_orchid,97.04,True
+unseen_05_image_00916.jpg,image_00916.jpg,frangipani,Франжипані,frangipani,100.0,True
+unseen_06_image_00896.jpg,image_00896.jpg,frangipani,Франжипані,frangipani,99.98,True
+unseen_07_image_00390.jpg,image_00390.jpg,water_lily,Латаття (Водяна лілія),water_lily,100.0,True
+unseen_08_image_03906.jpg,image_03906.jpg,purple_coneflower,Ехінацея пурпурова,purple_coneflower,100.0,True
+unseen_09_image_01884.jpg,image_01884.jpg,lotus,Лотос,lotus,99.48,True
+unseen_10_image_01994.jpg,image_01994.jpg,anthurium,Антуріум,anthurium,99.95,True
+unseen_11_image_07521.jpg,image_07521.jpg,bougainvillea,Бугенвілія,bougainvillea,99.73,True
+unseen_12_image_07219.jpg,image_07219.jpg,moon_orchid,Орхідея фаленопсис,moon_orchid,87.4,True
+unseen_13_image_07506.jpg,image_07506.jpg,bougainvillea,Бугенвілія,bougainvillea,100.0,True
+unseen_14_image_01868.jpg,image_01868.jpg,lotus,Лотос,lotus,100.0,True
+unseen_15_image_01736.jpg,image_01736.jpg,hibiscus,Гібіскус,hibiscus,100.0,True
+unseen_16_image_01531.jpg,image_01531.jpg,poinsettia,Пуансетія,poinsettia,100.0,True
+unseen_17_image_02029.jpg,image_02029.jpg,anthurium,Антуріум,anthurium,100.0,True
+unseen_18_image_03315.jpg,image_03315.jpg,bird_of_paradise,Стреліція (Райський птах),bird_of_paradise,100.0,True
+unseen_19_image_03828.jpg,image_03828.jpg,purple_coneflower,Ехінацея пурпурова,purple_coneflower,100.0,True
+unseen_20_image_03284.jpg,image_03284.jpg,bird_of_paradise,Стреліція (Райський птах),bird_of_paradise,100.0,True
+unseen_21_image_01359.jpg,image_01359.jpg,petunia,Петунія,petunia,95.1,True
+unseen_22_image_08106.jpg,image_08106.jpg,tiger_lily,Тигрова лілія,tiger_lily,100.0,True
+unseen_23_image_00156.jpg,image_00156.jpg,passion_flower,Пасифлора,passion_flower,100.0,True
+unseen_24_image_00268.jpg,image_00268.jpg,water_lily,Латаття (Водяна лілія),water_lily,100.0,True
+unseen_25_image_01380.jpg,image_01380.jpg,petunia,Петунія,petunia,100.0,True
+unseen_26_image_01649.jpg,image_01649.jpg,clematis,Клематис,clematis,99.99,True
+unseen_27_image_01751.jpg,image_01751.jpg,hibiscus,Гібіскус,hibiscus,100.0,True
+unseen_28_image_05521.jpg,image_05521.jpg,magnolia,Магнолія,magnolia,96.61,True
+unseen_29_image_00007.jpg,image_00007.jpg,passion_flower,Пасифлора,passion_flower,100.0,True
+unseen_30_image_01624.jpg,image_01624.jpg,clematis,Клематис,clematis,99.98,True

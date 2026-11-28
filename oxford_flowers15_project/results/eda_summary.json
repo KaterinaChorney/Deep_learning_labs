@@ -1,0 +1,98 @@
+{
+  "total_oxford102": 8189,
+  "num_classes": 15,
+  "clean_total": 1882,
+  "train_count": 1296,
+  "val_count": 278,
+  "test_count": 278,
+  "unseen_count": 30,
+  "corrupted_removed": 0,
+  "exact_dups_removed": 0,
+  "near_dups_removed": 11,
+  "near_dups_list": [
+    [
+      "image_03285.jpg",
+      "image_03351.jpg",
+      "bird_of_paradise",
+      1
+    ],
+    [
+      "image_03293.jpg",
+      "image_03311.jpg",
+      "bird_of_paradise",
+      3
+    ],
+    [
+      "image_00842.jpg",
+      "image_00926.jpg",
+      "frangipani",
+      1
+    ],
+    [
+      "image_01757.jpg",
+      "image_01774.jpg",
+      "hibiscus",
+      2
+    ],
+    [
+      "image_01827.jpg",
+      "image_01870.jpg",
+      "lotus",
+      0
+    ],
+    [
+      "image_01835.jpg",
+      "image_01858.jpg",
+      "lotus",
+      1
+    ],
+    [
+      "image_01862.jpg",
+      "image_01887.jpg",
+      "lotus",
+      0
+    ],
+    [
+      "image_01867.jpg",
+      "image_01933.jpg",
+      "lotus",
+      1
+    ],
+    [
+      "image_01889.jpg",
+      "image_01906.jpg",
+      "lotus",
+      0
+    ],
+    [
+      "image_01900.jpg",
+      "image_01904.jpg",
+      "lotus",
+      2
+    ]
+  ],
+  "min_class": "moon_orchid",
+  "min_class_count": 40,
+  "max_class": "petunia",
+  "max_class_count": 258,
+  "imbalance_ratio": 6.45,
+  "width_min": 500,
+  "width_max": 1024,
+  "width_median": 667,
+  "height_min": 500,
+  "height_max": 923,
+  "height_median": 500,
+  "aspect_min": 0.54,
+  "aspect_max": 2.05,
+  "rgb_mean": [
+    0.424,
+    0.3686,
+    0.3014
+  ],
+  "rgb_std": [
+    0.2728,
+    0.2236,
+    0.243
+  ],
+  "zip_size_mb": 81.5
+}

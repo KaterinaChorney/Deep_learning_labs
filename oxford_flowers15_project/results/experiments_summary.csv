@@ -1,0 +1,8 @@
+﻿exp_id,model,stage,params_total,epochs_run,train_time_s,val_acc,val_macro_f1,test_acc,test_macro_f1,test_weighted_f1,test_top3_acc
+Exp 1,"Custom CNN (з нуля, Sequential)",Baseline,423247,25,958.3,0.5396,0.52,0.4784,0.4555,0.4651,0.7734
+Exp 2,MobileNetV2 (Transfer Learning),Transfer Learning,2594895,12,238.1,0.9712,0.9611,0.9317,0.9282,0.9314,0.9964
+Exp 3,EfficientNetB0 (Transfer Learning),Transfer Learning,4386482,12,406.9,0.9928,0.9949,0.9604,0.9597,0.9602,1.0
+Exp 4,DenseNet121 (Transfer Learning),Transfer Learning,7307855,12,869.7,0.9712,0.9754,0.9424,0.9362,0.9425,0.9964
+Exp 6a,"EfficientNetB0 Fine-Tuned (top-30, lr=0.0001)",Fine-Tuning,4386482,12,435.3,0.9928,0.9949,0.9784,0.9702,0.9782,0.9964
+Exp 6b,"EfficientNetB0 Fine-Tuned (top-60, lr=5e-05)",Fine-Tuning,4386482,12,488.2,0.9964,0.9974,0.9784,0.9703,0.9783,0.9964
+Exp 6c,"DenseNet121 Fine-Tuned (top-40, lr=8e-05)",Fine-Tuning,7307855,12,850.4,0.982,0.9811,0.9748,0.9734,0.975,1.0

@@ -1,0 +1,18 @@
+{
+  "champion": {
+    "exp_id": "Exp 6b",
+    "model": "EfficientNetB0 Fine-Tuned (top-60, lr=5e-05)",
+    "stage": "Fine-Tuning",
+    "params_total": 4386482,
+    "epochs_run": 12,
+    "train_time_s": 488.2,
+    "val_acc": 0.9964,
+    "val_macro_f1": 0.9974,
+    "test_acc": 0.9784,
+    "test_macro_f1": 0.9703,
+    "test_weighted_f1": 0.9783,
+    "test_top3_acc": 0.9964
+  },
+  "source_file": "exp6b_efficientnetb0_ft60.keras",
+  "champion_file": "best_flowers15_champion.keras"
+}

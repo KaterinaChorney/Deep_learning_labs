@@ -1,0 +1,50 @@
+{
+  "champion_model": "EfficientNetB0 Fine-Tuned (top-60, lr=5e-05)",
+  "test_samples": 278,
+  "test_accuracy": 0.9784,
+  "test_top3_accuracy": 0.9964,
+  "test_macro_precision": 0.9767,
+  "test_macro_recall": 0.967,
+  "test_macro_f1": 0.9703,
+  "test_weighted_f1": 0.9783,
+  "test_macro_roc_auc": 0.9998,
+  "test_micro_roc_auc": 0.9998,
+  "misclassified_count": 6,
+  "top_confusions": [
+    {
+      "true_class": "bougainvillea",
+      "pred_class": "anthurium",
+      "count": 1
+    },
+    {
+      "true_class": "bougainvillea",
+      "pred_class": "water_lily",
+      "count": 1
+    },
+    {
+      "true_class": "clematis",
+      "pred_class": "poinsettia",
+      "count": 1
+    },
+    {
+      "true_class": "hibiscus",
+      "pred_class": "anthurium",
+      "count": 1
+    },
+    {
+      "true_class": "magnolia",
+      "pred_class": "lotus",
+      "count": 1
+    },
+    {
+      "true_class": "tiger_lily",
+      "pred_class": "bird_of_paradise",
+      "count": 1
+    }
+  ],
+  "unseen_samples": 30,
+  "unseen_correct": 30,
+  "unseen_accuracy": 1.0,
+  "unseen_macro_f1": 1.0,
+  "unseen_errors": []
+}
